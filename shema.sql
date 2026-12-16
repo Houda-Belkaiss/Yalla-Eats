@@ -31,3 +31,7 @@ CREATE TABLE plats(id SERIAL PRIMARY KEY,
                     date_ajout DATE DEFAULT CURRENT_DATE,
                     restaurant_id INT NOT NULL, CONSTRAINT fk_plats_restaurant FOREIGN KEY (restaurant_id) REFERENCES restaurants(id) ON DELETE CASCADE
 );
+
+-- show database structure --
+\d plats;
+\d restaurants;
